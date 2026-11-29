@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.3.19] - 2026-11-29
+
 ### Security
 
 - **`mariadb:11.4` was rebuilt upstream**; the pin moved from `sha256:a8992b5e5404…` to `sha256:3142de550b6c…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -246,7 +250,8 @@ v1.2.0.
   that boots the stack and requires the UI to answer through Traefik.
 - `.env.example`; `.env` gitignored.
 
-[Unreleased]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.18...HEAD
+[Unreleased]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.19...HEAD
+[1.3.19]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.18...v1.3.19
 [1.3.18]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.17...v1.3.18
 [1.3.17]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.16...v1.3.17
 [1.3.16]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.15...v1.3.16
