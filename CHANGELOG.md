@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.3.22] - 2026-12-11
+
 ### Security
 
 - **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:e7db1d52872c…` to `sha256:dfa0119fead6…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -272,7 +276,8 @@ v1.2.0.
   that boots the stack and requires the UI to answer through Traefik.
 - `.env.example`; `.env` gitignored.
 
-[Unreleased]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.21...HEAD
+[Unreleased]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.22...HEAD
+[1.3.22]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.21...v1.3.22
 [1.3.21]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.20...v1.3.21
 [1.3.20]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.19...v1.3.20
 [1.3.19]: https://github.com/heyvaldemar/gaseous-server-using-docker-compose/compare/v1.3.18...v1.3.19
