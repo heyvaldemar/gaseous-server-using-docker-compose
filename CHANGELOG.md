@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`gaseousgames/gaseousserver:v1.7.14` moved to `gaseousgames/gaseousserver:v2.0.0`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 
 ## [1.3.24] - 2026-12-18
 
